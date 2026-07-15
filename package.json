@@ -1,0 +1,13 @@
+{
+  "name": "datepackage",
+  "version": "1.0.0",
+  "description": "Utilidad para manejar fechas en formato timestamp y long time",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["date", "nodejs"],
+  "author": "Ana Castro",
+  "license": "ISC",
+  "type": "commonjs"
+}
